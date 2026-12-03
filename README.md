@@ -68,6 +68,7 @@
 <summary><h2>🍴 Forks</h2></summary>
   
 <!-- inicio-forks -->
+- [Open-Industry-Project](https://github.com/cityny/Open-Industry-Project)
 - [PaddleOCR](https://github.com/cityny/PaddleOCR)
 - [Scrapling](https://github.com/cityny/Scrapling)
 - [algonius-browser](https://github.com/cityny/algonius-browser)
@@ -87,6 +88,7 @@
 - [Scrapling](https://github.com/D4Vinci/Scrapling)
 - [Osintgram](https://github.com/Datalux/Osintgram)
 - [esp32-rf-receiver](https://github.com/DominikPalo/esp32-rf-receiver)
+- [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
 - [scrcpy](https://github.com/Genymobile/scrcpy)
 - [n8n_ai_agents](https://github.com/GhufranBarcha/n8n_ai_agents)
 - [GroveGrab](https://github.com/GopikChenth/GroveGrab)
@@ -171,7 +173,6 @@
 - [dock-droid](https://github.com/sickcodes/dock-droid)
 - [awesome](https://github.com/sindresorhus/awesome)
 - [free-for-creators](https://github.com/skyzhao1223/free-for-creators)
-- [spotify-downloader](https://github.com/spotDL/spotify-downloader)
 - [phoneinfoga](https://github.com/sundowndev/phoneinfoga)
 - [tesseract](https://github.com/tesseract-ocr/tesseract)
 - [galaxy](https://github.com/uiverse-io/galaxy)
