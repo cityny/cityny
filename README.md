@@ -81,6 +81,7 @@
 <summary><h2>⭐ Stars Repo</h2></summary>
 
 <!-- inicio-stars -->
+- [realism-effects](https://github.com/0beqz/realism-effects)
 - [Super-Light-Web-WhatsApp-API-Server](https://github.com/Alucard0x1/Super-Light-Web-WhatsApp-API-Server)
 - [web-mcp-bridge](https://github.com/AstraxOf/web-mcp-bridge)
 - [ai-marketplace-monitor](https://github.com/BoPeng/ai-marketplace-monitor)
@@ -91,7 +92,6 @@
 - [Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)
 - [scrcpy](https://github.com/Genymobile/scrcpy)
 - [n8n_ai_agents](https://github.com/GhufranBarcha/n8n_ai_agents)
-- [GroveGrab](https://github.com/GopikChenth/GroveGrab)
 - [nanobot](https://github.com/HKUDS/nanobot)
 - [docker-android](https://github.com/HQarroum/docker-android)
 - [Planificador-de-Horarios-Empresariales](https://github.com/Ignacio-Cancino1/Planificador-de-Horarios-Empresariales)
@@ -101,9 +101,9 @@
 - [wifi-3d-fusion](https://github.com/MaliosDark/wifi-3d-fusion)
 - [rs-sdk](https://github.com/MaxBittker/rs-sdk)
 - [WSABuilds](https://github.com/MustardChef/WSABuilds)
+- [n8ao](https://github.com/N8python/n8ao)
 - [httpsms](https://github.com/NdoleStudio/httpsms)
 - [ascii-draw](https://github.com/Nokse22/ascii-draw)
-- [self.so](https://github.com/Nutlope/self.so)
 - [Open-Industry-Project](https://github.com/Open-Industry-Project/Open-Industry-Project)
 - [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 - [CompressPDF](https://github.com/OpenToolKit/CompressPDF)
@@ -116,9 +116,10 @@
 - [Telegram-OSINT](https://github.com/The-Osint-Toolbox/Telegram-OSINT)
 - [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)
 - [income-generator](https://github.com/XternA/income-generator)
-- [n8n-workflows](https://github.com/Zie619/n8n-workflows)
+- [realism-three.js](https://github.com/abhayexe/realism-three.js)
 - [openclaw-mission-control](https://github.com/abhi1693/openclaw-mission-control)
 - [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme)
+- [codevember-2026](https://github.com/acher249/codevember-2026)
 - [mcp-evolution-whatsapp-api](https://github.com/aiteks-ltda/mcp-evolution-whatsapp-api)
 - [mengram](https://github.com/alibaizhanov/mengram)
 - [opencode](https://github.com/anomalyco/opencode)
@@ -135,7 +136,6 @@
 - [n8n-mcp](https://github.com/czlonkowski/n8n-mcp)
 - [n8n-nodes-message-debounce](https://github.com/danielreisjj/n8n-nodes-message-debounce)
 - [ScrapedIn](https://github.com/dchrastil/ScrapedIn)
-- [waha](https://github.com/devlikeapro/waha)
 - [InternetIncome](https://github.com/engageub/InternetIncome)
 - [evershop](https://github.com/evershopcommerce/evershop)
 - [evolution-api](https://github.com/evolution-foundation/evolution-api)
@@ -144,6 +144,7 @@
 - [pangolin](https://github.com/fosrl/pangolin)
 - [binance-bcv-dolar](https://github.com/gabrielbaute/binance-bcv-dolar)
 - [postiz-app](https://github.com/gitroomhq/postiz-app)
+- [filament](https://github.com/google/filament)
 - [mcp-chrome](https://github.com/hangwin/mcp-chrome)
 - [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server)
 - [ESP32-LoRa](https://github.com/ingeniero-yt/ESP32-LoRa)
@@ -180,6 +181,5 @@
 - [Zefoy-TikTok-Automator](https://github.com/useragents/Zefoy-TikTok-Automator)
 - [stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp)
-- [social-media-posts](https://github.com/zafar-saleem/social-media-posts)
 <!-- final-stars -->
 </details>
