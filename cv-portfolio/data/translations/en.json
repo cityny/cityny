@@ -5,7 +5,9 @@
     "theme_button": "🌓 Mode",
     "label_es": "🇪🇸 ES",
     "label_en": "🇺🇸 EN",
-    "visits": "Visits"
+    "visits": "Visits",
+    "view_full": "View full CV",
+    "view_focused": "View focused CV"
   },
   "sections": {
     "profiles": "Profiles",

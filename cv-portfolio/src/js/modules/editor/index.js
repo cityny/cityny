@@ -4,8 +4,8 @@
 
 import { hasStoredToken, storeToken, unlockToken, forgetToken } from "./crypto.js";
 import { loadFile, saveFile } from "./github.js";
-import { SECTIONS } from "./schema.js?v=20261015c";
-import { buildForm } from "./form.js";
+import { SECTIONS } from "./schema.js?v=20261215a";
+import { buildForm } from "./form.js?v=20261215a";
 import { openDialog } from "./dialog.js";
 
 const MIN_PASSWORD_LENGTH = 8;

@@ -26,6 +26,10 @@
 
     /* Elementos a ocultar. Los iconos (Material Symbols, Font Awesome) son
        caracteres de uso privado: en el PDF salen como letras invisibles o "□". */
+    /* La vista completa no se imprime (los proyectos ya llegan elegidos por printProjects.js) */
+    .cv-solo-completa:not(.project-item) { display: none !important; }
+    .cv-solo-enfocada { display: revert !important; }
+
     nav, footer, .bg-video, .qr-container, .preview-tooltip,
     .project-video-container, .project-preview-container .material-symbols-outlined,
     .material-symbols-outlined, .social-icon, [class^="fa-"], [class*=" fa-"] {

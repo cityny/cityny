@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Dionny Jose Núñez Márquez",
-    "title_es": "Ingeniero Electrónico | Desarrollador de Software y Mantenimiento Industrial",
-    "title_en": "Electronic Engineer | Software Developer and Industrial Maintenance",
-    "summary_es": "Ingeniero Electrónico y Desarrollador de Software enfocado en automatización e infraestructura. Experiencia en mantenimiento industrial crítico (sistemas Tetra Pak, PLC) y despliegue de soluciones tecnológicas (VPS, desarrollo Full-Stack). Orientado a la resolución de problemas y optimización de procesos bajo estrictas normas de calidad.",
-    "summary_en": "Electronic Engineer and Software Developer focused on automation and infrastructure. Experience in critical industrial maintenance (Tetra Pak systems, PLC) and deployment of technological solutions (VPS, Full-Stack development). Oriented towards problem-solving and process optimization under strict quality standards.",
+    "title_es": "Ingeniero Electrónico | Automatización Industrial, Instrumentación y Mantenimiento",
+    "title_en": "Electronic Engineer | Industrial Automation, Instrumentation and Maintenance",
+    "summary_es": "Ingeniero Electrónico orientado a la automatización industrial. Experiencia en mantenimiento de líneas de envasado Tetra Pak y Fabrima: diagnóstico de PLC (GE Fanuc), lógica Ladder y fallas eléctricas con análisis de planos. Montaje y configuración de pantallas HMI (Fatek y Rockwell en equipos Tetra Pak), calibración de instrumentos y mantenimiento de calderas, válvulas de control y generadores. En formación autodidacta en PLC Siemens y sistemas SCADA. Programación en Python como apoyo a la supervisión y el análisis de datos de planta.",
+    "summary_en": "Electronic Engineer focused on industrial automation. Experience maintaining Tetra Pak and Fabrima packaging lines: PLC troubleshooting (GE Fanuc), Ladder logic and electrical fault diagnosis using drawings. Installation and configuration of HMI panels (Fatek and Rockwell on Tetra Pak equipment), instrument calibration and maintenance of boilers, control valves and generators. Self-taught training in Siemens PLC and SCADA systems. Python programming to support plant monitoring and data analysis.",
     "email": "dionnyn@gmail.com",
     "phones": [
       {
@@ -46,10 +46,27 @@
   ],
   "certifications": [
     {
+      "name_es": "PLC Siemens",
+      "name_en": "Siemens PLC",
+      "institution": "Formación autodidacta",
+      "institution_en": "Self-taught training",
+      "date": "En curso",
+      "date_en": "In progress"
+    },
+    {
+      "name_es": "Sistemas SCADA",
+      "name_en": "SCADA systems",
+      "institution": "Formación autodidacta",
+      "institution_en": "Self-taught training",
+      "date": "En curso",
+      "date_en": "In progress"
+    },
+    {
       "name_es": "Soporte técnico IT (Tier I)",
       "name_en": "IT Support Troubleshooting (Tier I)",
       "institution": "Appoint Pros",
-      "date": "03/2023"
+      "date": "03/2023",
+      "vista": "completa"
     },
     {
       "name_es": "Fundamentos del diseño de redes",
@@ -61,13 +78,15 @@
       "name_es": "Ciberseguridad en el trabajo",
       "name_en": "Cybersecurity at Work",
       "institution": "Google España",
-      "date": "10/2020"
+      "date": "10/2020",
+      "vista": "completa"
     },
     {
       "name_es": "Computación en la nube",
       "name_en": "Cloud Computing",
       "institution": "Google España",
-      "date": "10/2020"
+      "date": "10/2020",
+      "vista": "completa"
     },
     {
       "name_es": "Instalación de sistemas solares fotovoltaicos residenciales y comerciales",
@@ -85,7 +104,8 @@
       "name_es": "Introducción a las instalaciones eléctricas domiciliarias",
       "name_en": "Introduction to Residential Electrical Installations",
       "institution": "Universidad Privada del Norte (Miríadax)",
-      "date": "08/2014"
+      "date": "08/2014",
+      "vista": "completa"
     }
   ],
   "experience": [
@@ -117,10 +137,16 @@
       "preview": "docs/san_simon.jpg",
       "summary_es": [
         "Automatización y Control: Restablecimiento operativo de llenadoras Tetra Pak TBA/8 (PLC GE Fanuc) y corrección de averías lógicas en equipos Fabrima mediante análisis de planos.",
+        "HMI: Montaje y configuración de pantallas HMI Fatek y Rockwell en llenadoras Tetra Pak.",
+        "Instrumentación: Calibración de sensores, destiladores, balanzas analíticas y pHmetros; mantenimiento de válvula de control Foxboro.",
+        "Calderas y generación: Reemplazo de termocuplas y relés de 11 pines en calderas Cymsa y Hurst y monitoreo de su operación; monitoreo de parámetros de 2 generadores eléctricos SDMO.",
         "Infraestructura: Ejecución del montaje de torre de enfriamiento (con soporte internacional en inglés) y diseño de bypass en tuberías críticas para garantizar continuidad operativa."
       ],
       "summary_en": [
         "Automation and Control: Operational restoration of Tetra Pak TBA/8 filling machines (GE Fanuc PLC) and correction of logic faults in Fabrima equipment through blueprint analysis.",
+        "HMI: Installation and configuration of Fatek and Rockwell HMI panels on Tetra Pak filling machines.",
+        "Instrumentation: Calibration of sensors, distillers, analytical balances and pH meters; maintenance of a Foxboro control valve.",
+        "Boilers and power generation: Replacement of thermocouples and 11-pin relays on Cymsa and Hurst boilers and monitoring of their operation; parameter monitoring of 2 SDMO electric generators.",
         "Infrastructure: Execution of cooling tower assembly (with international English support) and design of bypasses in critical pipelines to guarantee operational continuity."
       ]
     },
@@ -155,7 +181,8 @@
       "summary_en": [
         "Execution of direct mass field selection and interview processes for the detection of socio-labor profiles.",
         "Evaluation of analytical and technical competencies, ensuring the efficient filtering of qualified candidates."
-      ]
+      ],
+      "vista": "completa"
     },
     {
       "company": "URBE",
@@ -216,8 +243,7 @@
         "Plant Layout",
         "Engineering Drawings",
         "Technical Design"
-      ],
-      "pdf_default": false
+      ]
     },
     {
       "name": "Portafolio 28W - Simulación 3D de almacén de materia prima",
@@ -332,7 +358,9 @@
         "Tailwind CSS",
         "Netlify"
       ],
-      "short_url": "tinyurl.com/2c7o7zqd"
+      "short_url": "tinyurl.com/2c7o7zqd",
+      "pdf_default": false,
+      "vista": "completa"
     },
     {
       "name": "Planificador inteligente de ciclos de trabajo",
@@ -352,7 +380,9 @@
         "Vite",
         "TailwindCSS"
       ],
-      "short_url": "tinyurl.com/25wvm6lm"
+      "short_url": "tinyurl.com/25wvm6lm",
+      "pdf_default": false,
+      "vista": "completa"
     },
     {
       "name": "Deuda Flow",
@@ -371,93 +401,19 @@
         "PostgreSQL",
         "Android"
       ],
-      "short_url": "play.google.com/store/apps/details?id=com.deudaflow.app"
+      "short_url": "play.google.com/store/apps/details?id=com.deudaflow.app",
+      "pdf_default": false,
+      "vista": "completa"
     }
   ],
   "skills": [
-    {
-      "category_es": "Desarrollo Móvil",
-      "category_en": "Mobile Development",
-      "keywords": [
-        {
-          "name": "Flutter",
-          "badge": "Flutter"
-        },
-        {
-          "name": "Dart",
-          "badge": "Dart"
-        },
-        {
-          "name": "Android",
-          "badge": "Android"
-        }
-      ]
-    },
-    {
-      "category_es": "Backend",
-      "category_en": "Backend Development",
-      "keywords": [
-        {
-          "name": "Node.js",
-          "badge": "Node.js"
-        },
-        {
-          "name": "Python",
-          "badge": "Python"
-        },
-        {
-          "name": "JavaScript",
-          "badge": "JavaScript"
-        }
-      ]
-    },
-    {
-      "category_es": "DevOps",
-      "category_en": "DevOps",
-      "keywords": [
-        {
-          "name": "Docker",
-          "badge": "Docker"
-        },
-        {
-          "name": "GitHub Actions",
-          "badge": "GitHub Actions"
-        },
-        {
-          "name": "Alpine Linux",
-          "badge": "Alpine Linux"
-        },
-        {
-          "name": "Ubuntu",
-          "badge": "Ubuntu"
-        },
-        {
-          "name": "Vercel",
-          "badge": "Vercel"
-        }
-      ]
-    },
-    {
-      "category_es": "Bases de Datos",
-      "category_en": "Databases",
-      "keywords": [
-        {
-          "name": "PostgreSQL",
-          "badge": "PostgreSQL"
-        },
-        {
-          "name": "Supabase",
-          "badge": "Supabase"
-        }
-      ]
-    },
     {
       "category_es": "Automatización",
       "category_en": "Automation",
       "keywords": [
         {
-          "name": "PLC",
-          "badge": "PLC"
+          "name": "PLC (GE Fanuc)",
+          "badge": "PLC (GE Fanuc)"
         },
         {
           "name": "Lenguaje Ladder",
@@ -466,10 +422,66 @@
           "badge_en": "Ladder Logic"
         },
         {
-          "name": "HMI industrial",
-          "name_en": "Industrial HMI",
-          "badge": "HMI industrial",
-          "badge_en": "Industrial HMI"
+          "name": "HMI Fatek",
+          "badge": "HMI Fatek"
+        },
+        {
+          "name": "HMI Rockwell (Tetra Pak)",
+          "badge": "HMI Rockwell (Tetra Pak)"
+        }
+      ]
+    },
+    {
+      "category_es": "Instrumentación",
+      "category_en": "Instrumentation",
+      "keywords": [
+        {
+          "name": "Calibración de instrumentos",
+          "name_en": "Instrument calibration",
+          "badge": "Calibración de instrumentos",
+          "badge_en": "Instrument calibration"
+        },
+        {
+          "name": "Termocuplas y sensores",
+          "name_en": "Thermocouples and sensors",
+          "badge": "Termocuplas y sensores",
+          "badge_en": "Thermocouples and sensors"
+        },
+        {
+          "name": "Válvulas de control (Foxboro)",
+          "name_en": "Control valves (Foxboro)",
+          "badge": "Válvulas de control (Foxboro)",
+          "badge_en": "Control valves (Foxboro)"
+        },
+        {
+          "name": "Lectura de planos eléctricos",
+          "name_en": "Electrical drawings",
+          "badge": "Lectura de planos eléctricos",
+          "badge_en": "Electrical drawings"
+        }
+      ]
+    },
+    {
+      "category_es": "Software y datos",
+      "category_en": "Software and data",
+      "vista": "enfocada",
+      "keywords": [
+        {
+          "name": "Python",
+          "badge": "Python"
+        },
+        {
+          "name": "PostgreSQL",
+          "badge": "PostgreSQL"
+        },
+        {
+          "name": "Docker",
+          "badge": "Docker"
+        },
+        {
+          "name": "Linux",
+          "badge": "Linux",
+          "logo": "ubuntu"
         }
       ]
     },
@@ -495,22 +507,6 @@
       ]
     },
     {
-      "category_es": "Análisis de datos",
-      "category_en": "Data Analysis",
-      "keywords": [
-        {
-          "name": "Data Entry",
-          "badge": "Data Entry",
-          "logo": "https://img.icons8.com/color/48/data-configuration.png"
-        },
-        {
-          "name": "Data Analyst",
-          "badge": "Data Analyst",
-          "logo": "https://img.icons8.com/color/48/combo-chart--v1.png"
-        }
-      ]
-    },
-    {
       "category_es": "Idiomas",
       "category_en": "Languages",
       "keywords": [
@@ -529,6 +525,103 @@
           "logo": "https://flagcdn.com/w20/us.png"
         }
       ]
+    },
+    {
+      "category_es": "Desarrollo Móvil",
+      "category_en": "Mobile Development",
+      "keywords": [
+        {
+          "name": "Flutter",
+          "badge": "Flutter"
+        },
+        {
+          "name": "Dart",
+          "badge": "Dart"
+        },
+        {
+          "name": "Android",
+          "badge": "Android"
+        }
+      ],
+      "vista": "completa"
+    },
+    {
+      "category_es": "Backend",
+      "category_en": "Backend Development",
+      "keywords": [
+        {
+          "name": "Node.js",
+          "badge": "Node.js"
+        },
+        {
+          "name": "Python",
+          "badge": "Python"
+        },
+        {
+          "name": "JavaScript",
+          "badge": "JavaScript"
+        }
+      ],
+      "vista": "completa"
+    },
+    {
+      "category_es": "DevOps",
+      "category_en": "DevOps",
+      "keywords": [
+        {
+          "name": "Docker",
+          "badge": "Docker"
+        },
+        {
+          "name": "GitHub Actions",
+          "badge": "GitHub Actions"
+        },
+        {
+          "name": "Alpine Linux",
+          "badge": "Alpine Linux"
+        },
+        {
+          "name": "Ubuntu",
+          "badge": "Ubuntu"
+        },
+        {
+          "name": "Vercel",
+          "badge": "Vercel"
+        }
+      ],
+      "vista": "completa"
+    },
+    {
+      "category_es": "Bases de Datos",
+      "category_en": "Databases",
+      "keywords": [
+        {
+          "name": "PostgreSQL",
+          "badge": "PostgreSQL"
+        },
+        {
+          "name": "Supabase",
+          "badge": "Supabase"
+        }
+      ],
+      "vista": "completa"
+    },
+    {
+      "category_es": "Análisis de datos",
+      "category_en": "Data Analysis",
+      "keywords": [
+        {
+          "name": "Data Entry",
+          "badge": "Data Entry",
+          "logo": "https://img.icons8.com/color/48/data-configuration.png"
+        },
+        {
+          "name": "Data Analyst",
+          "badge": "Data Analyst",
+          "logo": "https://img.icons8.com/color/48/combo-chart--v1.png"
+        }
+      ],
+      "vista": "completa"
     }
   ]
 }

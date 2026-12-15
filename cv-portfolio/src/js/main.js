@@ -1,5 +1,5 @@
 import { loadResumeData } from "./modules/api.js";
-import { renderResume } from "./modules/renderer.js?v=20261125b";
+import { renderResume } from "./modules/renderer.js?v=20261215a";
 import {
   toggleTheme,
   initBackgroundVideo,
@@ -7,8 +7,8 @@ import {
   togglePrintOptions,
   closePrintOptions,
   initMobilePreviewTooltips,
-} from "./modules/ui.js?v=20261125b";
-import { printApa, printBothLanguages, printPersonal, printSingleLanguage } from "./modules/print.js?v=20261125b";
+} from "./modules/ui.js?v=20261215a";
+import { printApa, printBothLanguages, printPersonal, printSingleLanguage } from "./modules/print.js?v=20261215a";
 import { initVisitCounter } from "./modules/ui/visits.js";
 
 /**
@@ -85,7 +85,7 @@ function setupEditorTrigger() {
     clicks = 0;
     const personal = document.getElementById("print-personal");
     if (personal) personal.style.display = personal.style.display === "none" ? "" : "none";
-    const editor = await import("./modules/editor/index.js?v=20261015c");
+    const editor = await import("./modules/editor/index.js?v=20261215a");
     editor.revealEditButton(editorPage);
   });
 }
@@ -94,6 +94,7 @@ function setupEditorTrigger() {
  * Traduce los textos fijos de la barra superior
  */
 function applyUiTranslations(t) {
+  updateViewToggle(t);
   const visitsLabel = document.getElementById("visit-counter-label");
   if (visitsLabel && t.ui && t.ui.visits) visitsLabel.textContent = t.ui.visits;
   if (!t.print) return;
@@ -113,9 +114,32 @@ function applyUiTranslations(t) {
 }
 
 /**
+ * Botón «Ver CV completo» / «Ver CV enfocado»: muestra u oculta lo marcado con
+ * "vista" en static.json (renderer.js). Solo cambia la pantalla: el PDF sale enfocado.
+ */
+function updateViewToggle(t = translations) {
+  const btn = document.getElementById("view-toggle");
+  if (!btn) return;
+  const completo = document.body.classList.contains("cv-completo");
+  const ui = (t && t.ui) || {};
+  const text = completo ? ui.view_focused || "Ver CV enfocado" : ui.view_full || "Ver CV completo";
+  document.getElementById("view-toggle-label").textContent = text;
+  btn.title = text;
+  btn.setAttribute("aria-pressed", String(completo));
+  btn.querySelector(".material-symbols-outlined").textContent = completo ? "unfold_less" : "unfold_more";
+}
+
+/**
  * Configuración de Event Listeners
  */
 function setupEventListeners() {
+  const viewBtn = document.getElementById("view-toggle");
+  if (viewBtn)
+    viewBtn.addEventListener("click", () => {
+      document.body.classList.toggle("cv-completo");
+      updateViewToggle();
+    });
+
   // Cambio de tema
   const themeBtn = document.getElementById("theme-toggle");
   if (themeBtn) themeBtn.addEventListener("click", toggleTheme);

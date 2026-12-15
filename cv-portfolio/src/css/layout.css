@@ -153,3 +153,11 @@ footer p {
     font-size: 0.9em;
     opacity: 0.85;
 }
+
+/* Vistas del CV (renderer.js): la enfocada es la normal y la que se imprime;
+   «Ver CV completo» (body.cv-completo) muestra también lo marcado "vista": "completa". */
+@media screen {
+    body:not(.cv-completo) .cv-solo-completa { display: none !important; }
+    body.cv-completo .cv-solo-enfocada { display: none !important; }
+}
+#view-toggle { display: inline-flex; align-items: center; gap: 4px; }

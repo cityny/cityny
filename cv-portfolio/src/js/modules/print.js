@@ -1,5 +1,5 @@
-import { generateResumeHTML } from './renderer.js?v=20261125b';
-import { chooseProjects } from './printProjects.js?v=20261125b';
+import { generateResumeHTML } from './renderer.js?v=20261215a';
+import { chooseProjects } from './printProjects.js?v=20261215a';
 
 /**
  * Prepara el documento para impresión (común para single y both)

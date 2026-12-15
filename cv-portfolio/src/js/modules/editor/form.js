@@ -31,6 +31,27 @@ function control(obj, key, field, tag, onChange) {
   const wrap = el("label", "cv-ed-control");
   if (tag) wrap.append(el("span", "cv-ed-lang", tag));
 
+  // Lista de opciones: [valor, texto]; el valor vacío borra la clave
+  if (field.type === "select") {
+    const select = document.createElement("select");
+    field.options.forEach(([value, text]) => {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = text;
+      select.append(option);
+    });
+    select.value = String(obj[key] ?? "");
+    select.addEventListener("change", () => {
+      // "true"/"false" se guardan como booleanos (pdf_default: false)
+      const value = { true: true, false: false }[select.value] ?? select.value;
+      if (value === "") delete obj[key];
+      else obj[key] = value;
+      onChange();
+    });
+    wrap.append(select);
+    return wrap;
+  }
+
   const multiline = field.type === "textarea" || field.type === "lines";
   const input = document.createElement(multiline ? "textarea" : "input");
   if (multiline) input.rows = 4;

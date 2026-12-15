@@ -14,6 +14,16 @@ function skillLabel(k, lang) {
   return badge.toLowerCase().includes(name.toLowerCase()) ? badge : `${name} (${badge})`;
 }
 
+// Vistas del CV: un elemento con "vista": "completa" solo se ve al pulsar «Ver CV completo»
+// (nunca en el PDF, salvo un proyecto pedido a propósito); con "vista": "enfocada" solo en
+// la vista normal, que es la que se imprime. Sin "vista", en las dos.
+function vistaClass(item) {
+  if (item.vista === "completa") return " cv-solo-completa";
+  if (item.vista === "enfocada") return " cv-solo-enfocada";
+  return "";
+}
+const enPdf = (item) => item.vista !== "completa";
+
 // "Ciudad, Estado (VE)"; sin ciudad ni estado, solo el país ("Venezuela").
 function locationText(loc) {
   const parts = [loc.city, loc.region].filter(Boolean);
@@ -71,7 +81,7 @@ export function generateResumeHTML(staticData, translations, currentLang) {
     .map((skill) => {
       const categoryKey = currentLang === "es" ? "category_es" : "category_en";
       return `
-            <div class="item-box">
+            <div class="item-box${vistaClass(skill)}">
                 <strong>${skill[categoryKey]}:</strong>
                 <div class="skills-badges">
                     ${skill.keywords
@@ -83,7 +93,7 @@ export function generateResumeHTML(staticData, translations, currentLang) {
                         const keywordName = k[`name_${currentLang}`] || k.name;
                         const keywordBadge = skillLabel(k, currentLang);
                         return `
-                        <div class="custom-badge-container" title="${keywordName}">
+                        <div class="custom-badge-container${vistaClass(k)}" title="${keywordName}">
                             <img src="${logoSrc}" alt="" loading="lazy" decoding="async" onerror="this.remove()">
                             <span>${keywordBadge}</span>
                         </div>`;
@@ -108,7 +118,7 @@ export function generateResumeHTML(staticData, translations, currentLang) {
           </span>`
         : `<span class="job-title" tabindex="0" role="button" aria-haspopup="true" aria-expanded="false">${job[positionKey]}</span>`;
       return `
-            <div class="item-box job">
+            <div class="item-box job${vistaClass(job)}">
                 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; margin-bottom: 4px;">
                     <strong style="margin-right: 15px;"><span class="material-symbols-outlined" style="font-size: 1.1em; vertical-align: sub;">work</span> ${titleHtml}</strong>
                     <span style="font-size: 0.9em; opacity: 0.85;">${job.company} &nbsp;|&nbsp; ${job[periodKey]}</span>
@@ -123,9 +133,10 @@ export function generateResumeHTML(staticData, translations, currentLang) {
   // Para imprimir: una línea de texto por categoría, que un ATS lee en orden
   // (las columnas de insignias se leen mezcladas fila por fila).
   const skillsPrintHtml = s.skills
+    .filter(enPdf)
     .map((skill) => {
       const category = skill[currentLang === "es" ? "category_es" : "category_en"];
-      return `<p><strong>${category}:</strong> ${skill.keywords.map((k) => skillLabel(k, currentLang)).join(", ")}</p>`;
+      return `<p><strong>${category}:</strong> ${skill.keywords.filter(enPdf).map((k) => skillLabel(k, currentLang)).join(", ")}</p>`;
     })
     .join("");
 
@@ -147,9 +158,11 @@ export function generateResumeHTML(staticData, translations, currentLang) {
   const certificationsHtml = (s.certifications || [])
     .map((c) => {
       const name = c[`name_${currentLang}`] || c.name_es;
+      const institution = c[`institution_${currentLang}`] || c.institution;
+      const date = c[`date_${currentLang}`] || c.date;
       return `
-            <div class="item-box cert-item">
-                <strong>${name}</strong> — ${c.institution}${c.date ? `<span class="edu-period">&nbsp;|&nbsp; ${c.date}</span>` : ""}
+            <div class="item-box cert-item${vistaClass(c)}">
+                <strong>${name}</strong> — ${institution}${date ? `<span class="edu-period">&nbsp;|&nbsp; ${date}</span>` : ""}
             </div>`;
     })
     .join("");
@@ -175,7 +188,7 @@ export function generateResumeHTML(staticData, translations, currentLang) {
       const techKey =
         currentLang === "es" ? "technologies_es" : "technologies_en";
       return `
-            <div class="item-box job project-item">
+            <div class="item-box job project-item${vistaClass(project)}">
                 <div class="project-body">
                     <strong>${project[`name_${currentLang}`] || project.name}</strong>
                     <p>${project[descKey]}</p>

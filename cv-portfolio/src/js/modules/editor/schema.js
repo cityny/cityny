@@ -17,6 +17,18 @@ const profileFields = [
   { key: "url", label: "Enlace", type: "text" },
 ];
 
+// Vista en la que sale cada elemento (renderer.js): la enfocada es la normal y la del PDF.
+const vistaField = {
+  key: "vista",
+  label: "¿En qué vista se ve?",
+  type: "select",
+  options: [
+    ["", "En las dos"],
+    ["completa", "Solo en «Ver CV completo» (no sale en el PDF)"],
+    ["enfocada", "Solo en la vista normal y el PDF"],
+  ],
+};
+
 const keywordFields = [
   { keys: ["name", "name_en"], label: "Nombre", type: "text", optional: ["name_en"] },
   { keys: ["badge", "badge_en"], label: "Texto de la etiqueta", type: "text", optional: ["badge_en"] },
@@ -27,6 +39,7 @@ const keywordFields = [
     optional: ["logo"],
     hint: "Enlace a una imagen. Vacío: se usa el icono de assets/icons si existe.",
   },
+  vistaField,
 ];
 
 export const SECTIONS = [
@@ -78,6 +91,7 @@ export const SECTIONS = [
     create: () => ({ category_es: "", category_en: "", keywords: [] }),
     fields: [
       { keys: ["category_es", "category_en"], label: "Categoría", type: "text" },
+      vistaField,
       {
         key: "keywords",
         label: "Habilidades de la categoría",
@@ -116,6 +130,7 @@ export const SECTIONS = [
         optional: ["preview"],
         hint: "Ruta de una imagen ya subida, por ejemplo docs/san_simon.jpg",
       },
+      vistaField,
     ],
   },
   {
@@ -140,8 +155,15 @@ export const SECTIONS = [
     create: () => ({ name_es: "", name_en: "", institution: "", date: "" }),
     fields: [
       { keys: ["name_es", "name_en"], label: "Curso", type: "text" },
-      { key: "institution", label: "Institución", type: "text" },
-      { key: "date", label: "Fecha", type: "text", hint: "MM/AAAA, por ejemplo 03/2023" },
+      { keys: ["institution", "institution_en"], label: "Institución", type: "text", optional: ["institution_en"] },
+      {
+        keys: ["date", "date_en"],
+        label: "Fecha",
+        type: "text",
+        optional: ["date_en"],
+        hint: "MM/AAAA, por ejemplo 03/2023; o «En curso» / «In progress»",
+      },
+      vistaField,
     ],
   },
   {
@@ -192,6 +214,16 @@ export const SECTIONS = [
         label: "Tecnologías y habilidades (separadas por comas)",
         type: "csv",
       },
+      {
+        key: "pdf_default",
+        label: "¿Sale en el PDF de siempre?",
+        type: "select",
+        options: [
+          ["", "Sí"],
+          ["false", "No (se puede pedir al imprimir o desde el bot)"],
+        ],
+      },
+      vistaField,
     ],
   },
 ];
