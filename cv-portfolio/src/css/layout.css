@@ -160,4 +160,10 @@ footer p {
     body:not(.cv-completo) .cv-solo-completa { display: none !important; }
     body.cv-completo .cv-solo-enfocada { display: none !important; }
 }
-#view-toggle { display: inline-flex; align-items: center; gap: 4px; }
+/* Solo el icono; el texto queda para lectores de pantalla y como sugerencia (title) al pasar el cursor */
+#view-toggle { display: inline-flex; align-items: center; justify-content: center; }
+#view-toggle .material-symbols-outlined { margin-right: 0; }
+#view-toggle-label {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}

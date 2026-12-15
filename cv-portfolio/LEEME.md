@@ -10,7 +10,7 @@ publica la web y regenera los PDF (`.github/workflows/deploy-cv.yml` con
 ## Vistas: enfocada y completa
 
 La web se abre en la **vista enfocada** (automatización industrial), que es
-también la que se imprime. El botón **Ver CV completo** de la barra muestra
+también la que se imprime. El botón con el icono ↕ de la barra («Ver CV completo» al pasar el cursor) muestra
 además lo que está guardado para otros perfiles. Cada elemento (categoría de
 habilidades, habilidad, empleo, curso o proyecto) puede llevar:
 

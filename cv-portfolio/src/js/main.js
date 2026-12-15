@@ -125,6 +125,7 @@ function updateViewToggle(t = translations) {
   const text = completo ? ui.view_focused || "Ver CV enfocado" : ui.view_full || "Ver CV completo";
   document.getElementById("view-toggle-label").textContent = text;
   btn.title = text;
+  btn.setAttribute("aria-label", text);
   btn.setAttribute("aria-pressed", String(completo));
   btn.querySelector(".material-symbols-outlined").textContent = completo ? "unfold_less" : "unfold_more";
 }
