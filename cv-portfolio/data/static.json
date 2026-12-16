@@ -404,6 +404,48 @@
       "short_url": "play.google.com/store/apps/details?id=com.deudaflow.app",
       "pdf_default": false,
       "vista": "completa"
+    },
+    {
+      "name": "Flujograma Animado - Línea de Producción de Muebles",
+      "name_en": "Animated Flowchart - Furniture Production Line",
+      "description_es": "Flujograma secuencial animado de una línea de muebles de 22 etapas (LPE-1 a LPE-22): corte, canteado en circuito cerrado (cada tabla recircula hasta tener sus 4 cantos), perforado y empaque. Cada equipo tiene su icono animado, las fases se iluminan al paso de las piezas y se controla con Iniciar, Detener (pausa) y Reiniciar; incluye impresión a PDF.",
+      "description_en": "Animated sequential flowchart of a 22-stage furniture line (LPE-1 to LPE-22): cutting, closed-loop edge banding (each board recirculates until all 4 edges are banded), drilling and packing. Each machine has its own animated icon, phases light up as parts pass, and it is controlled with Start, Stop (pause) and Restart; includes print to PDF.",
+      "url": "docs/flujogramas/?flujo=1",
+      "preview": "docs/flujograma_muebles.jpg",
+      "technologies_es": [
+        "Rive",
+        "Diagramas de proceso",
+        "Líneas de producción",
+        "Animación interactiva"
+      ],
+      "technologies_en": [
+        "Rive",
+        "Process Diagrams",
+        "Production Lines",
+        "Interactive Animation"
+      ],
+      "pdf_default": false
+    },
+    {
+      "name": "Flujograma Animado - Laminado de Madera Lisa Taisan",
+      "name_en": "Animated Flowchart - Taisan Smooth Wood Lamination",
+      "description_es": "Flujograma secuencial animado de una línea de laminado Taisan de 16 etapas (LPT-1 a LPT-16): carga, limpieza, túneles de calentamiento, laminado, corte, volteo e instalación de capa protectora. El panel cambia de aspecto en cada proceso (laminado, corte, volteo, film) y se controla con Iniciar, Detener (pausa) y Reiniciar; incluye impresión a PDF.",
+      "description_en": "Animated sequential flowchart of a 16-stage Taisan lamination line (LPT-1 to LPT-16): loading, dust cleaning, heating tunnels, laminating, cutting, flipping and protective film. The panel changes appearance at each process (lamination, cutting, flipping, film) and it is controlled with Start, Stop (pause) and Restart; includes print to PDF.",
+      "url": "docs/flujogramas/?flujo=2",
+      "preview": "docs/flujograma_taisan.jpg",
+      "technologies_es": [
+        "Rive",
+        "Diagramas de proceso",
+        "Líneas de producción",
+        "Animación interactiva"
+      ],
+      "technologies_en": [
+        "Rive",
+        "Process Diagrams",
+        "Production Lines",
+        "Interactive Animation"
+      ],
+      "pdf_default": false
     }
   ],
   "skills": [
