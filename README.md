@@ -72,6 +72,7 @@
 - [PaddleOCR](https://github.com/cityny/PaddleOCR)
 - [Scrapling](https://github.com/cityny/Scrapling)
 - [algonius-browser](https://github.com/cityny/algonius-browser)
+- [msm8916-openwrt](https://github.com/cityny/msm8916-openwrt)
 - [shopper](https://github.com/cityny/shopper)
 - [web-mcp-bridge](https://github.com/cityny/web-mcp-bridge)
 <!-- final-forks -->
